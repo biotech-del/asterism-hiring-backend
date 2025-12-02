@@ -9,11 +9,8 @@ const cors = require("cors");
 const app = express();
 
 // Allow your main website to call this API
-app.use(
-  cors({
-    origin: "https://www.asterismservices.com",
-  })
-);
+app.use(cors());
+
 
 // Multer: store uploaded files in memory
 const upload = multer({ storage: multer.memoryStorage() });
